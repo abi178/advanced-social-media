@@ -1,0 +1,193 @@
+/* =========================
+   LARGE TABLETS
+========================= */
+
+@media (max-width: 992px) {
+
+  .navbar {
+    padding: 16px 25px;
+  }
+
+  .home-container {
+    max-width: 90%;
+  }
+
+  .profile-page {
+    width: 95%;
+  }
+
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px;
+  }
+
+  .nav-links {
+    width: 100%;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+  }
+
+  .home-container {
+    width: 100%;
+    padding: 0 15px;
+  }
+
+  .auth-container {
+    width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+  }
+
+  .profile-stats {
+    gap: 35px;
+  }
+
+  .profile-avatar {
+    width: 110px;
+    height: 110px;
+    font-size: 45px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 576px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-link {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .logout-btn {
+    width: 100%;
+  }
+
+  .home-container {
+    padding: 12px;
+  }
+
+  .create-post {
+    padding: 18px;
+  }
+
+  .post-card {
+    padding: 18px;
+  }
+
+  .post-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .author-info {
+    text-align: center;
+  }
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  .post-actions {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .like-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .profile-cover {
+    height: 170px;
+  }
+
+  .profile-avatar {
+    width: 90px;
+    height: 90px;
+
+    margin-top: -65px;
+
+    font-size: 35px;
+  }
+
+  .profile-name {
+    font-size: 26px;
+  }
+
+  .profile-username,
+  .profile-email {
+    font-size: 15px;
+  }
+
+  .profile-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .stat h3 {
+    font-size: 26px;
+  }
+
+}
+
+/* =========================
+   EXTRA SMALL DEVICES
+========================= */
+
+@media (max-width: 360px) {
+
+  .auth-container {
+    padding: 20px;
+  }
+
+  .auth-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .auth-container input {
+    padding: 12px;
+  }
+
+  .auth-container button {
+    padding: 12px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+}
