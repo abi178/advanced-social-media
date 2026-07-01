@@ -376,9 +376,6 @@ npm test
 
 # Screenshots
 
-Add screenshots here.
-
-
 
 - Login
 ![Login Page](docs/screenshots/login.png)
