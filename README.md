@@ -4,6 +4,13 @@ A modern full-stack social media application built with the MERN Stack that allo
 
 ---
 
+## Live Demo
+
+- **Frontend:** https://advanced-social-media.vercel.app
+- **Backend API:** https://advanced-social-media-backend.onrender.com
+
+---
+
 # Live Features
 
 - JWT Authentication
@@ -409,6 +416,16 @@ REST API endpoints tested successfully using Postman. Here POST
 
 ![Postman Testing](docs/screenshots/postmanPost.png)
 
+---
+
+## Deployment
+
+- Frontend deployed on **Vercel**
+- Backend deployed on **Render**
+- Images hosted on **Cloudinary**
+- Database hosted on **MongoDB Atlas**
+
+---
 
 # Conclusion
 
